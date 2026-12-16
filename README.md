@@ -20,4 +20,6 @@ A personal finance app for tracking daily expenses, loan and card EMIs, and cred
 
 ## How I build
 
-I use **HTML, CSS, JavaScript, and Capacitor** for Day Book’s mobile interface, and **GitHub Actions** to build its Android APK.
+I use **AI tools** to help build my apps, from prototyping features to refining the code.
+
+For Day Book, I use **HTML, CSS, JavaScript, and Capacitor** for Day Book’s mobile interface, and **GitHub Actions** to build its Android APK.
