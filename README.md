@@ -1,16 +1,23 @@
-## Hi there 👋
+# Afeef
 
-<!--
-**afeef123/afeef123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Android apps for everyday money tasks**
 
-Here are some ideas to get you started:
+I build tools for recording payments, tracking expenses, and seeing what’s still due. I’m especially interested in offline workflows that stay easy to use on a phone.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+### Day Book · Daily collections
+
+An offline Android ledger for recording full and partial payments, tracking customer balances, and exporting collection reports as PDFs.
+
+[Project and screenshots](https://github.com/afeef123/Day-book#app-screenshots) · [Download Android APK](https://github.com/afeef123/Day-book/releases/download/android-preview/DayBook-Android.apk)
+
+### Pocket Ledger · Personal expenses
+
+A personal finance app for tracking daily expenses, loan and card EMIs, and credit card balances.
+
+[View Android downloads](https://github.com/afeef123/Pocket-Ledger-Downloads)
+
+## How I build
+
+I use **HTML, CSS, JavaScript, and Capacitor** for Day Book’s mobile interface, and **GitHub Actions** to build its Android APK.
