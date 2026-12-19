@@ -1,25 +1,28 @@
-# Afeef
+# Muhammed Afeef
 
-**Android apps for everyday money tasks**
+**Android developer · Kerala, India**
 
-I build tools for recording payments, tracking expenses, and seeing what’s still due. I’m especially interested in offline workflows that stay easy to use on a phone.
+I build Android apps for tasks I want to finish on my phone, from recording a part payment to making a video small enough to share. I use AI tools to prototype screens, refine code and troubleshoot builds.
 
-## Featured projects
+## Inside the apps
 
-### Day Book · Daily collections
+| [Day Book](https://github.com/afeef123/Day-book) | [ReelShrink Pro](https://github.com/afeef123/ReelShrink-Pro) |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/afeef123/Day-book/main/day-book-dashboard.webp" alt="Day Book collections dashboard" width="245"> | <img src="https://raw.githubusercontent.com/afeef123/ReelShrink-Pro/main/reelshrink-pro-ui.png" alt="ReelShrink Pro compression presets" width="245"> |
+| Track payments and balances offline | Trim clips and choose an export size |
 
-An offline Android ledger for recording full and partial payments, tracking customer balances, and exporting collection reports as PDFs.
+## Android projects
 
-[Project and screenshots](https://github.com/afeef123/Day-book#app-screenshots) · [Download Android APK](https://github.com/afeef123/Day-book/releases/download/android-preview/DayBook-Android.apk)
-
-### Pocket Ledger · Personal expenses
-
-A personal finance app for tracking daily expenses, loan and card EMIs, and credit card balances.
-
-[View Android downloads](https://github.com/afeef123/Pocket-Ledger-Downloads)
+| Project | What you can do | Access |
+| --- | --- | --- |
+| [Day Book](https://github.com/afeef123/Day-book) | Record partial payments and share PDF statements. | [Preview](https://github.com/afeef123/Day-book/releases/tag/android-preview) |
+| [PDF Toolbox](https://github.com/afeef123/PDF-Toolbox) | Create, merge, split and compress PDFs offline. | [Releases](https://github.com/afeef123/PDF-Toolbox/releases) |
+| [ReelShrink Pro](https://github.com/afeef123/ReelShrink-Pro) | Compress a batch of videos for Reels, Shorts or WhatsApp. | [Preview](https://github.com/afeef123/ReelShrink-Pro/releases/tag/android-preview) |
+| [TapCam](https://github.com/afeef123/TapCam) | Start and stop a recording with one tap. | [Builds](https://github.com/afeef123/TapCam/actions) |
+| [Private Vault](https://github.com/afeef123/Private-Vault) | Explore a personal document organizer with sample records. | [Builds](https://github.com/afeef123/Private-Vault/actions) |
 
 ## How I build
 
-I use **AI tools** to help build my apps, from prototyping features to refining the code.
+I work with Flutter, Capacitor and Android Studio. GitHub Actions builds Android packages for testing.
 
-For Day Book, I use **HTML, CSS, JavaScript, and Capacitor** for Day Book’s mobile interface, and **GitHub Actions** to build its Android APK.
+For feedback, open an issue in the relevant project with your Android version and steps to reproduce the problem. Please remove personal details from screenshots.
